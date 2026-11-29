@@ -11,6 +11,7 @@
 | **tap_configurations** | [**Array&lt;NetworkInterfaceTapConfiguration&gt;**](NetworkInterfaceTapConfiguration.md) | A list of TapConfigurations of the network interface. | [optional][readonly] |
 | **dns_settings** | [**NetworkInterfaceDnsSettings**](NetworkInterfaceDnsSettings.md) |  | [optional] |
 | **mac_address** | **String** | The MAC address of the network interface. | [optional][readonly] |
+| **network_adapter_index** | **Integer** | The index of the physical network adapter. | [optional] |
 | **primary** | **Boolean** | Whether this is a primary network interface on a virtual machine. | [optional][readonly] |
 | **vnet_encryption_supported** | **Boolean** | Whether the virtual machine this nic is attached to supports encryption. | [optional][readonly] |
 | **default_outbound_connectivity_enabled** | **Boolean** | Whether default outbound connectivity for nic was configured or not. | [optional][readonly] |
@@ -41,6 +42,7 @@ instance = AzureRest::NetworkInterfacePropertiesFormat.new(
   tap_configurations: null,
   dns_settings: null,
   mac_address: null,
+  network_adapter_index: null,
   primary: null,
   vnet_encryption_supported: null,
   default_outbound_connectivity_enabled: null,

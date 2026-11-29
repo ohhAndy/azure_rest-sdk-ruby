@@ -5,6 +5,7 @@
 | Name | Type | Description | Notes |
 | ---- | ---- | ----------- | ----- |
 | **nva_sku** | [**VirtualApplianceSkuProperties**](VirtualApplianceSkuProperties.md) |  | [optional] |
+| **load_balancer_configuration** | [**NetworkVirtualApplianceLoadBalancerConfiguration**](NetworkVirtualApplianceLoadBalancerConfiguration.md) |  | [optional] |
 | **address_prefix** | **String** | Address Prefix. | [optional][readonly] |
 | **address_prefix_v6** | **String** | Address Prefix for Dual-Stack NVAs. | [optional][readonly] |
 | **boot_strap_configuration_blobs** | **Array&lt;String&gt;** | BootStrapConfigurationBlobs storage URLs. | [optional] |
@@ -37,6 +38,7 @@ require 'azure_rest'
 
 instance = AzureRest::NetworkVirtualAppliancePropertiesFormat.new(
   nva_sku: null,
+  load_balancer_configuration: null,
   address_prefix: null,
   address_prefix_v6: null,
   boot_strap_configuration_blobs: null,

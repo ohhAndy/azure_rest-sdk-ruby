@@ -10,6 +10,7 @@
 | **destination_port_range** | **Integer** | NVA port ranges to be opened up. One needs to provide specific ports. | [optional] |
 | **destination_port_ranges** | **Array&lt;String&gt;** | NVA port ranges to be opened up. One can provide a range of ports. Allowed port value between 0 and 65535. | [optional] |
 | **applies_on** | **Array&lt;String&gt;** | Public IP name in case of Permanent Rule type &amp; Interface Name in case of Auto Expire Rule type | [optional] |
+| **load_balancer_configuration** | [**NetworkVirtualApplianceLoadBalancerConfiguration**](NetworkVirtualApplianceLoadBalancerConfiguration.md) |  | [optional] |
 
 ## Example
 
@@ -22,7 +23,8 @@ instance = AzureRest::InboundSecurityRules.new(
   source_address_prefix: null,
   destination_port_range: null,
   destination_port_ranges: null,
-  applies_on: null
+  applies_on: null,
+  load_balancer_configuration: null
 )
 ```
 

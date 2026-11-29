@@ -10,7 +10,7 @@
 | **additional_unattend_content** | [**Array&lt;AdditionalUnattendContent&gt;**](AdditionalUnattendContent.md) | Specifies additional base-64 encoded XML formatted information that can be included in the Unattend.xml file, which is used by Windows Setup. | [optional] |
 | **patch_settings** | [**PatchSettings**](PatchSettings.md) |  | [optional] |
 | **win_rm** | [**WinRMConfiguration**](WinRMConfiguration.md) |  | [optional] |
-| **enable_vm_agent_platform_updates** | **Boolean** | Indicates whether VMAgent Platform Updates are enabled for the Windows Virtual Machine. | [optional][readonly] |
+| **enable_vm_agent_platform_updates** | **Boolean** | Indicates whether VMAgent Platform Updates are enabled for the Windows Virtual Machine. This property is planned for deprecation and is managed by the platform. Customers cannot modify it through the API. | [optional][readonly] |
 
 ## Example
 
