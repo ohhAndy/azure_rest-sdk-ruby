@@ -106,7 +106,7 @@ nil (empty response body)
 
 
 
-Attach and detach data disks to/from a virtual machine in a VM scale set.
+[Preview Feature] Attach and detach data disks to/from a virtual machine in a VM scale set.
 
 ### Examples
 

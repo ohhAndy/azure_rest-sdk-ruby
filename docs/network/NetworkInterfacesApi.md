@@ -48,7 +48,7 @@ api_version = 'api_version_example' # String | The API version to use for this o
 subscription_id = '38400000-8cf0-11bd-b23e-10b96e4ef00d' # String | The ID of the target subscription. The value must be an UUID.
 resource_group_name = 'resource_group_name_example' # String | The name of the resource group. The name is case insensitive.
 network_interface_name = 'network_interface_name_example' # String | The name of the network interface.
-ip_configuration_name = 'ip_configuration_name_example' # String | The name of the ip configuration name.
+ip_configuration_name = 'ip_configuration_name_example' # String | The name of the ip configuration.
 
 begin
   
@@ -85,7 +85,7 @@ end
 | **subscription_id** | **String** | The ID of the target subscription. The value must be an UUID. |  |
 | **resource_group_name** | **String** | The name of the resource group. The name is case insensitive. |  |
 | **network_interface_name** | **String** | The name of the network interface. |  |
-| **ip_configuration_name** | **String** | The name of the ip configuration name. |  |
+| **ip_configuration_name** | **String** | The name of the ip configuration. |  |
 
 ### Return type
 

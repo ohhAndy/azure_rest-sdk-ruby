@@ -114,7 +114,7 @@ end
 
 
 
-Attach and detach data disks to/from the virtual machine.
+[Preview Feature] Attach and detach data disks to/from the virtual machine.
 
 ### Examples
 
